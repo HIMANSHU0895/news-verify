@@ -1,0 +1,22 @@
+# flask
+# flask-cors
+# scikit-learn
+# joblib
+# fastapi
+# uvicorn
+# joblib
+# scikit-learn
+# numpy
+# transformers
+# torch
+# pandas
+
+
+flask
+flask-cors
+joblib
+scikit-learn
+transformers
+torch
+sentence-transformers
+faiss-cpu
